@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>vocAcIón </title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <header class="nav">
+    <div class="brand">
+      <div class="brand-text">
+        <strong>VocaciónIA</strong>
+        <span>Test vocacional conversacional</span>
+      </div>
+    </div>
+
+    <button class="btn ghost" id="btnOpenChatTop">Chatea ahora !</button>
+  </header>
+
+  <main class="hero">
+    <section class="hero-left">
+      <div class="pill">Test de Personalidad con un Modelo de AI</div>
+      <h1>Descubre carreras ideales para ti con un chat de “examen de personalidad”.</h1>
+      <p>
+        Te haré preguntas rápidas, analizaré tus respuestas y al final te daré un reporte con
+        carreras recomendadas, por qué encajan contigo y un plan de 7 días.
+      </p>
+
+      <div class="cta-row">
+        <button class="btn primary" id="btnOpenChat">Chat</button>
+        <button class="btn" id="btnExample">Ejemplo</button>
+      </div>
+
+      <div class="badges">
+        <div class="badge">✅ Recomendaciones con razones</div>
+        <div class="badge">✅ Plan de 7 días</div>
+        <div class="badge">✅ Enfoque práctico</div>
+      </div>
+    </section>
+
+    <section class="hero-right">
+      <div class="card preview">
+        <div class="preview-top">
+          <div class="preview-title">Vista previa</div>
+          <div class="preview-sub">Así se ve el chat</div>
+        </div>
+
+        <div class="bubble bot">Hola 👋 ¿Qué te emociona más aprender o construir?</div>
+        <div class="bubble user">Me gusta programar y resolver problemas.</div>
+        <div class="bubble bot">Perfecto. ¿Qué prefieres: datos, seguridad, apps o redes?</div>
+
+        <div class="preview-footer">
+          Reporte final: perfil + carreras + plan
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Modal Chat -->
+  <div class="modal" id="chatModal" aria-hidden="true">
+    <div class="overlay" data-close="true"></div>
+
+    <div class="chat" role="dialog" aria-modal="true" aria-label="Chat Vocacional">
+      <div class="chat-header">
+        <div class="chat-head-left">
+          <div class="chat-title">Chat vocacional</div>
+          <div class="chat-status" id="chatStatus">Listo</div>
+        </div>
+
+        <div class="chat-head-actions">
+          <button class="btn ghost" id="btnReset">Reiniciar</button>
+          <button class="btn ghost" id="btnClose" aria-label="Cerrar">✕</button>
+        </div>
+      </div>
+
+      <div class="chat-body" id="chatBody"></div>
+
+      <div class="chat-footer">
+        <input id="chatInput" type="text" placeholder="Escribe tu respuesta..." autocomplete="off" />
+        <button class="btn primary" id="btnSend">Enviar</button>
+      </div>
+
+      <div class="chat-note">
+        Te recomendamos que respondas de manera natural, estas platicando con un amigo . Al final recibirás recomendaciones claras.
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
